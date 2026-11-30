@@ -43,7 +43,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.31.0",
-    "stripe": "^22.3.0",
+    "stripe": "^23.2.0",
     "zod": "^4.6.5"
   },
   "devDependencies": {
@@ -51,7 +51,7 @@
     "@types/node": "^26.1.0",
     "jest": "^30.4.2",
     "ts-jest": "^29.4.9",
-    "typescript": "^6.0.3"
+    "typescript": "^7.0.2"
   },
   "overrides": {
     "qs": "^6.15.2",
